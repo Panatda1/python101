@@ -1,0 +1,7 @@
+print('my age is' , 18, 'I have',3500.50, 'Bth.')
+print('my age is %d I have %.2f Bth.' %(18,3500.50))
+print('my age is '+ str(18)+' I have '+ str(3500.50)+' Bth')
+print('my age is {0} I have {1:2f} Bth.'.format(18,3500.50))
+print('5+4 = ',5+4)
+print('5+4 = %.2f' %(5+4))
+print('5+4= '+str(5+4))
